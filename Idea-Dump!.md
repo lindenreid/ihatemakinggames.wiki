@@ -1,4 +1,3 @@
-Welcome to the ihatemakinggames wiki!
 This is our idea dump page.
 
 elevator pitch-
