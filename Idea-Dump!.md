@@ -9,7 +9,6 @@ under the pretense of hating making video games
 because making games is hard and forces personal exploration
 
 stuff that could happen:
-you’re at work
 * Nothing works
 * Inspiration never hits
 * Your boss fixes a stupid bug in a second
@@ -18,7 +17,6 @@ you’re at work
 * People complaining on the forums
 * Death threat
 * Everybody on twitter is making cooler stuff than you
-you’re at home trying to relax
 * You play competitive overwatch and a creepy guy hits on you
 * Your fave indie creators on Itch are making cooler stuff than you
 * You’re poor
