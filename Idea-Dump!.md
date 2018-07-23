@@ -5,9 +5,9 @@ This is our idea dump page.
 
 Two major themes of the game, ie, the two things that suck the most about making games:
 * Insecurity/ imposter syndrome
-** mostly communicated through private communications with friends
+  * mostly communicated through private communications with friends
 * Player entitlement
-** communicated through all community interaction (forums, twitter, etc)
+  * communicated through all community interaction (forums, twitter, etc)
 * The combination of these themes also shows a dichotomy between the private developer life (insecurity/fear) vs public presence (confidence)
 Try to make sure that all of the actions speak to one of these themes.
 
@@ -20,21 +20,21 @@ Is there a plot that you're lead through while you're clicking through everythin
 here's an edited list of applications needed, trimmed down to only include things imperative to the theme (plus a visual studio parody for the luls):
 APPLICATIONS & GENERAL ACTIONS
 * Chat server
-** looks like Discord
-** mostly for private communications with friends
+  * looks like Discord
+  * mostly for private communications with friends
 * Browser
-** (Twitter)
-*** community interaction
-*** posts from game development community
-*** cat pics
-** (Forums)
-*** community interaction
-** (Github)
-*** ppl commenting on your github repository
+  * (Twitter)
+    * community interaction
+    * posts from game development community
+    * cat pics
+  * (Forums)
+    * community interaction
+  * (Github)
+    * ppl commenting on your github repository
 * Coding editor
-** looks like Visual Studio
-** typing in coding editor looks like hackertyper.com and just outputs the code for IH8G
-** also sometimes it crashes for no reason
+  * looks like Visual Studio
+  * typing in coding editor looks like hackertyper.com and just outputs the code for IH8G
+  * also sometimes it crashes for no reason
 
 --------------
 5/22/18
