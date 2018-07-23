@@ -1,5 +1,44 @@
 This is our idea dump page.
 
+--------
+7/23/18
+
+Two major themes of the game, ie, the two things that suck the most about making games:
+* Insecurity/ imposter syndrome
+** mostly communicated through private communications with friends
+* Player entitlement
+** communicated through all community interaction (forums, twitter, etc)
+* The combination of these themes also shows a dichotomy between the private developer life (insecurity/fear) vs public presence (confidence)
+Try to make sure that all of the actions speak to one of these themes.
+
+Is there a plot that you're lead through while you're clicking through everything? Do the messages you read build up in information? What would the plot be??
+- where in the stage of development is the game? -> most dramatic moment would be right before release
+- plot could follow days leading up to release and post-release - could have several 'days' like in Emily Is Away
+- dialogue choices could affect how the community reacts to you, but doesn't change ending, which is the pOINT- you can be nice to the community but that doesn't change the fact that there are trolls and people will be shitty to you no matter what
+- also as a little bright light at the end of the tunnel, you feel good for having finished the game no matter what
+
+here's an edited list of applications needed, trimmed down to only include things imperative to the theme (plus a visual studio parody for the luls):
+APPLICATIONS & GENERAL ACTIONS
+* Chat server
+** looks like Discord
+** mostly for private communications with friends
+* Browser
+** (Twitter)
+*** community interaction
+*** posts from game development community
+*** cat pics
+** (Forums)
+*** community interaction
+** (Github)
+*** ppl commenting on your github repository
+* Coding editor
+** looks like Visual Studio
+** typing in coding editor looks like hackertyper.com and just outputs the code for IH8G
+** also sometimes it crashes for no reason
+
+--------------
+5/22/18
+
 elevator pitch-
 Game where you live a day in the life of somebody making a game
 
